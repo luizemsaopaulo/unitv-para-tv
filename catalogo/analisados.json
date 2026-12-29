@@ -1,0 +1,92 @@
+{
+ "494058367": {
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a"
+  ],
+  "certs": [
+   "0fd3d98319e7dc05830accaedcc9e2af8f3b89234a21a4d4e5ff5e04fecbb2a7"
+  ],
+  "icone": "res/dJ.png",
+  "marca": "2|2026-07-29T13:10:45Z|36643164",
+  "maxSdk": 0,
+  "minSdk": 21,
+  "package": "com.global.unitviptv",
+  "sha256": "22e9d9ca9a9f8443872d495126dd8fac72c382e707b4a28beb70516d9218c72e",
+  "size": 36643164,
+  "versionCode": 41901,
+  "versionName": "4.19.1"
+ },
+ "893220896": {
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a"
+  ],
+  "certs": [
+   "0fd3d98319e7dc05830accaedcc9e2af8f3b89234a21a4d4e5ff5e04fecbb2a7"
+  ],
+  "icone": "res/dJ.png",
+  "marca": "2|2026-12-17T00:41:58Z|41039139",
+  "maxSdk": 0,
+  "minSdk": 21,
+  "package": "com.global.unitviptv",
+  "sha256": "29f0b34f8452afdea47af242df45bccb7f50eb6c14d694b5d113dfa70f31e9b2",
+  "size": 41039139,
+  "versionCode": 42200,
+  "versionName": "4.22.0"
+ },
+ "907496605": {
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a"
+  ],
+  "certs": [
+   "0fd3d98319e7dc05830accaedcc9e2af8f3b89234a21a4d4e5ff5e04fecbb2a7"
+  ],
+  "icone": "res/dJ.png",
+  "marca": "2|2026-12-19T20:00:30Z|41039139",
+  "maxSdk": 0,
+  "minSdk": 21,
+  "package": "com.global.unitviptv",
+  "sha256": "29f0b34f8452afdea47af242df45bccb7f50eb6c14d694b5d113dfa70f31e9b2",
+  "size": 41039139,
+  "versionCode": 42200,
+  "versionName": "4.22.0"
+ },
+ "910031635": {
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a"
+  ],
+  "certs": [
+   "0fd3d98319e7dc05830accaedcc9e2af8f3b89234a21a4d4e5ff5e04fecbb2a7"
+  ],
+  "icone": "res/dJ.png",
+  "marca": "2|2026-12-20T09:59:02Z|41330938",
+  "maxSdk": 0,
+  "minSdk": 21,
+  "package": "com.global.unitviptv",
+  "sha256": "21cd4ee85f57ff6b01f2af0d9d121275d030bd974552569c3ed79666f681c955",
+  "size": 41330938,
+  "versionCode": 42302,
+  "versionName": "4.23.2"
+ },
+ "959805536": {
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a"
+  ],
+  "certs": [
+   "0fd3d98319e7dc05830accaedcc9e2af8f3b89234a21a4d4e5ff5e04fecbb2a7"
+  ],
+  "icone": "res/dJ.png",
+  "marca": "2|2026-12-28T17:17:08Z|41329799",
+  "maxSdk": 0,
+  "minSdk": 21,
+  "package": "com.global.unitviptv",
+  "sha256": "37a13ea3cc1f8b7978796a53e9c37c01c82265bc7cb03825ae54d74721e84217",
+  "size": 41329799,
+  "versionCode": 42303,
+  "versionName": "4.23.3"
+ }
+}

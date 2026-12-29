@@ -1,0 +1,36 @@
+{
+  "schema": 2,
+  "revision": 1,
+  "updatedAt": "2026-12-29T00:38:30Z",
+  "catalogo": [
+    {
+      "name": "UniTV",
+      "package": "com.global.unitviptv",
+      "certificate_sha256": "0fd3d98319e7dc05830accaedcc9e2af8f3b89234a21a4d4e5ff5e04fecbb2a7",
+      "available": true,
+      "versionName": "4.23.3",
+      "versionCode": 42303,
+      "url": "https://github.com/luizemsaopaulo/unitv-para-tv/releases/download/v4.23.3/UniTV.apk",
+      "publishedAt": "2026-12-28T17:17:10Z",
+      "size": 41329799,
+      "sha256": "37a13ea3cc1f8b7978796a53e9c37c01c82265bc7cb03825ae54d74721e84217",
+      "minSdk": 21,
+      "maxSdk": 0,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "icon": "catalogo/icones/com.global.unitviptv.png",
+      "icon_sha256": "ab95c31a58ab9016c4cef2a0ee8207cc8a7b2e2271ba178d86f91a00be139ddd"
+    }
+  ],
+  "fontes": {
+    "luizemsaopaulo/unitv-para-tv": [
+      "download",
+      "v4.22.0",
+      "v4.23.2",
+      "v4.23.3"
+    ]
+  },
+  "apps": []
+}
